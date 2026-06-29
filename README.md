@@ -13,4 +13,4 @@ Scripts:
 7)  Fourier Denoiser                     :  Applies the selected Hard Cutoff Fourier denoising method on the timeseries data.
 8)  Automatic Fourier                    :  Applies the selected Adaptive Threshold Fourier denoising method on the timeseries data.
 9)  Calculate Extrema Metrics            :  Calculates the metrics on the timeseries with high amount of dynamic patterns (meaning the raw or the Adaptive Threshold data, that include the diurnal cycle).
-10) Calculate Extrema Metrics smoothed   :  Calculates the metrics on the timeseries with low amount of dynamic patterns (meaning the smppthed or the Hard Cutoff data, that don't include the diurnal cycle).
+10) Calculate Extrema Metrics smoothed   :  Calculates the metrics on the timeseries with low amount of dynamic patterns (meaning the smoothed or the Hard Cutoff data, that don't include the diurnal cycle).
